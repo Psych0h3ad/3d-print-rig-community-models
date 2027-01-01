@@ -1,0 +1,281 @@
+{
+  "tridex": {
+    "id": "reference_tridex",
+    "parts": 1462,
+    "cad": {
+      "url": "https://raw.githubusercontent.com/FrankenVoron/Tridex/e81abf1519dcd1ead141bc3ad16c281365a4d6df/CAD/Tridex_Assembly%20v13.zip?raw=1",
+      "path": "CAD/Tridex_Assembly v13.zip",
+      "sha256": "013c6595592fbf5e1978bc3b93653469ee1f7a19a07f03133a6775c79be22816",
+      "bytes": 36194956,
+      "gitblob": "5f55de7d4d72d4a82fe9ebc162b65bb108c8f3a7",
+      "names": [
+        "Tridex_Assembly v13.step"
+      ]
+    },
+    "license": {
+      "url": "https://raw.githubusercontent.com/FrankenVoron/Tridex/e81abf1519dcd1ead141bc3ad16c281365a4d6df/LICENSE?raw=1",
+      "path": "LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149,
+      "gitblob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+    },
+    "step_sha256": "2984b1baa602f89003d80a373ca5668a0321ed9351be00f062113a41fdfe30f7",
+    "files": {
+      "assembly_manifest.json": {
+        "path": "tridex/assembly_manifest.json.gz",
+        "bytes": 128872,
+        "sha256": "1a89c3d3dec0b8e44b84e25078241ead1972618ce2c9394f9ea4632de7684ea0",
+        "encoding": "gzip",
+        "decoded_sha256": "e705f5d86c699d8694ce8fe6eacf43c74afa70139386cb58a24b3a56d0aee90e",
+        "decoded_bytes": 808358
+      },
+      "machine_profile.json": {
+        "path": "tridex/machine_profile.json.gz",
+        "bytes": 457,
+        "sha256": "afff79f89b1020bc8ec094961808331b0f4df3ce848dfcb8eabf7388c318cfb9",
+        "encoding": "gzip",
+        "decoded_sha256": "0762b07f8890d8b85d24bd29436499c41b9b60fdb14a83c2e6d454ec8be75f5f",
+        "decoded_bytes": 659
+      },
+      "model.glb": {
+        "path": "tridex/model.glb.gz",
+        "bytes": 30922895,
+        "sha256": "ffcf392a9f610b490a3c77306a42db1727f036286cbd19ed9dc2ac6c0a76130c",
+        "encoding": "gzip",
+        "decoded_sha256": "87eb4f8076632f6906a28c0ff95480f1b4b71602392b32fe03a136f0b2fe1178",
+        "decoded_bytes": 63043680
+      }
+    },
+    "mesh": {
+      "rings": 21,
+      "remeshed": 6,
+      "missing": 0,
+      "degenerate": 306,
+      "sourceFaces": 71179,
+      "bodies": 1173,
+      "boundaryFaces": 7
+    }
+  },
+  "legacy": {
+    "id": "reference_legacy",
+    "parts": 777,
+    "cad": {
+      "url": "https://raw.githubusercontent.com/VoronDesign/Voron-Legacy/f89a32d7e21395170373096b9fd7d5918b2facdd/CAD/VORON_Legacy_Assembly.step?raw=1",
+      "path": "CAD/VORON_Legacy_Assembly.step",
+      "sha256": "82eecfd29123ebad857255a6cb8c75d16306254f040d4896cea26f4c33243e1d",
+      "bytes": 68872454,
+      "gitblob": "d8d65a6aba6d37ecf4c3f7e68f5d74df0a6ee44d"
+    },
+    "license": {
+      "url": "https://raw.githubusercontent.com/VoronDesign/Voron-Legacy/f89a32d7e21395170373096b9fd7d5918b2facdd/LICENSE?raw=1",
+      "path": "LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149,
+      "gitblob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+    },
+    "step_sha256": "82eecfd29123ebad857255a6cb8c75d16306254f040d4896cea26f4c33243e1d",
+    "files": {
+      "assembly_manifest.json": {
+        "path": "legacy/assembly_manifest.json.gz",
+        "bytes": 57574,
+        "sha256": "1c2c382aed6000da9ad5cd59f22f66632967813bf3d10eba0a9967dba82ddb37",
+        "encoding": "gzip",
+        "decoded_sha256": "aada355fe5381ec796dd9b3b0e07e7321750c83699f1d87c8dc0ccca8c8cf20b",
+        "decoded_bytes": 413191
+      },
+      "machine_profile.json": {
+        "path": "legacy/machine_profile.json.gz",
+        "bytes": 413,
+        "sha256": "942d08f642710d76945afe98eb36d0cce33fbf17cc6c3e6cdf833a54f5ca6041",
+        "encoding": "gzip",
+        "decoded_sha256": "d0a37737813c7563e5f6d4255ee8e74bdb28e315b9977a75953ae91739a86abf",
+        "decoded_bytes": 665
+      },
+      "model.glb": {
+        "path": "legacy/model.glb.gz",
+        "bytes": 11286503,
+        "sha256": "ab7b04c580f14339fbb6695e33ebdefe45d80cb61e7d98850c4c78499d1acb99",
+        "encoding": "gzip",
+        "decoded_sha256": "2e46ad32dcfb13b7ec05be4b8e042597671fb6e9751380c4c22b94f2efc00e00",
+        "decoded_bytes": 22467548
+      }
+    },
+    "mesh": {
+      "rings": 37,
+      "remeshed": 4,
+      "missing": 8,
+      "degenerate": 230,
+      "sourceFaces": 29528,
+      "bodies": 277,
+      "boundaryFaces": 1
+    }
+  },
+  "salad180": {
+    "id": "reference_salad180",
+    "parts": 1100,
+    "cad": {
+      "url": "https://raw.githubusercontent.com/PrintersForAnts/Salad_Fork/194efb6e01a3322a893c5dad8d26a2e0d4a55a3d/CAD/180%20CAD.step?raw=1",
+      "path": "CAD/180 CAD.step",
+      "sha256": "e2cf020dc93973cdd9299994db08671421d3e8389d9472aaaf1c61e434cd3f90",
+      "bytes": 84561089,
+      "gitblob": "7c873552e74c28c7124f9d6d4ab005c59d7db1a4"
+    },
+    "license": {
+      "url": "https://raw.githubusercontent.com/PrintersForAnts/Salad_Fork/194efb6e01a3322a893c5dad8d26a2e0d4a55a3d/LICENSE?raw=1",
+      "path": "LICENSE",
+      "sha256": "605e9047a563c5c8396ffb18232aa4304ec56586aee537c45064c6fb425e44ad",
+      "bytes": 35129,
+      "gitblob": "e62ec04cdeece724caeeeeaeb6ae1f6af1bb6b9a"
+    },
+    "step_sha256": "e2cf020dc93973cdd9299994db08671421d3e8389d9472aaaf1c61e434cd3f90",
+    "files": {
+      "assembly_manifest.json": {
+        "path": "salad180/assembly_manifest.json.gz",
+        "bytes": 81964,
+        "sha256": "0ac124260420e0a5013040c971bca22bd5f0a36aea6638f3eb9ca82fbe01a4c3",
+        "encoding": "gzip",
+        "decoded_sha256": "ad61fae7ea64441802295f67f840bdb69c5a5ab3bac0412db91a0404452a19d4",
+        "decoded_bytes": 593213
+      },
+      "machine_profile.json": {
+        "path": "salad180/machine_profile.json.gz",
+        "bytes": 421,
+        "sha256": "0804dc2c5b33fd2ea110c144a08acf50539312375218ab3c757f1f569f6a1d3b",
+        "encoding": "gzip",
+        "decoded_sha256": "7b1408e9fbd651629b9bc41ad572a6833e76d2b6084087c6a15dbf8b3caad44c",
+        "decoded_bytes": 666
+      },
+      "model.glb": {
+        "path": "salad180/model.glb.gz",
+        "bytes": 9744431,
+        "sha256": "61a9721433c3911a0bd0038a18c914141b2ba6c73ba72251c019de5556141ada",
+        "encoding": "gzip",
+        "decoded_sha256": "2d879df139ec097a52960ccc12131f5f92321dd52318ef4090c420793c071e7a",
+        "decoded_bytes": 24299044
+      }
+    },
+    "mesh": {
+      "rings": 6,
+      "remeshed": 0,
+      "missing": 0,
+      "degenerate": 140,
+      "sourceFaces": 34756,
+      "bodies": 605,
+      "boundaryFaces": 1
+    }
+  },
+  "tri120": {
+    "id": "reference_tri120",
+    "parts": 1584,
+    "cad": {
+      "url": "https://raw.githubusercontent.com/zruncho3d/tri-zero/16ffa62ee27fda8cd667a1c7c67d906c60a2dd72/CAD/Tri-Zero-Alpha6-2022-10-30.step.zip?raw=1",
+      "path": "CAD/Tri-Zero-Alpha6-2022-10-30.step.zip",
+      "sha256": "3d6ee40934adb1dcbaf9d4ad1dd51f5414cad8da966a66f412d0a6256252d99d",
+      "bytes": 23048096,
+      "gitblob": "1ad40902b0a6c240e9e78b995f6452b53a9d70de",
+      "names": [
+        "Tri-Zero-Alpha6-2022-10-30.step"
+      ]
+    },
+    "license": {
+      "url": "https://raw.githubusercontent.com/zruncho3d/tri-zero/16ffa62ee27fda8cd667a1c7c67d906c60a2dd72/LICENSE?raw=1",
+      "path": "LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149,
+      "gitblob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+    },
+    "step_sha256": "bf499a03432c5b8d52015c9b6d12dd1e34406b39a0bc57a767d1a1226d2b0e07",
+    "files": {
+      "assembly_manifest.json": {
+        "path": "tri120/assembly_manifest.json.gz",
+        "bytes": 75577,
+        "sha256": "9d4e38517b50450b47d891d096e052b233cbef8ee51ee3f5eb8db3ac170253fb",
+        "encoding": "gzip",
+        "decoded_sha256": "f9349e430ea11522a302ee370ad5b0ad59f8be9f14f38eb140486886d81834fd",
+        "decoded_bytes": 839172
+      },
+      "machine_profile.json": {
+        "path": "tri120/machine_profile.json.gz",
+        "bytes": 465,
+        "sha256": "8cbafeca88010f53abcc02ead82a544624319f1fcef525d5c1b914e821c5b016",
+        "encoding": "gzip",
+        "decoded_sha256": "91db10b0381378555b980bde9f3ac0d5bd55da0b8fc6835eee82a98f9ef7328e",
+        "decoded_bytes": 676
+      },
+      "model.glb": {
+        "path": "tri120/model.glb.gz",
+        "bytes": 9946813,
+        "sha256": "a4c7f6a56837460670f2abf84f49e08931bb953eaf0e781d191fe180c85d9bb0",
+        "encoding": "gzip",
+        "decoded_sha256": "23489cfce10479173718c7bd6d494688d392e8644fc7039ddcbd610ab4db61ef",
+        "decoded_bytes": 28065688
+      }
+    },
+    "mesh": {
+      "rings": 3,
+      "remeshed": 0,
+      "missing": 1,
+      "degenerate": 459,
+      "sourceFaces": 47415,
+      "bodies": 1175,
+      "boundaryFaces": 1
+    }
+  },
+  "velta": {
+    "id": "reference_velta",
+    "parts": 344,
+    "cad": {
+      "url": "https://raw.githubusercontent.com/rogerlz/Doron-Velta/a82c296ccb510cbbfe7076c85b129f3d522aef9e/CAD/Doron_Velta_R2%20v20.zip?raw=1",
+      "path": "CAD/Doron_Velta_R2 v20.zip",
+      "sha256": "65bd35a2d70344375e9cc6bd90b864b703550df52d9fa907c78c63ab0958ef84",
+      "bytes": 9947782,
+      "gitblob": "409aeed4e0c2dd3c8ae5c81cc99783150079d95c",
+      "names": [
+        "Doron_Velta_R2 v20.step"
+      ]
+    },
+    "license": {
+      "url": "https://raw.githubusercontent.com/rogerlz/Doron-Velta/a82c296ccb510cbbfe7076c85b129f3d522aef9e/LICENSE?raw=1",
+      "path": "LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149,
+      "gitblob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+    },
+    "step_sha256": "1edecdc7648ac03fd92ac417ebec64c85c8d906c0d07421c841a95d1420b57cc",
+    "files": {
+      "assembly_manifest.json": {
+        "path": "velta/assembly_manifest.json.gz",
+        "bytes": 36220,
+        "sha256": "93cc43308cdd9ad0a43fd2bdbd8b8cb97e3e4027a635fcf326a58d4d52edac78",
+        "encoding": "gzip",
+        "decoded_sha256": "7b78ca5ed0dc788e73449fe3429992752d9829f5ea5fff442f711d60d61edfbb",
+        "decoded_bytes": 210037
+      },
+      "machine_profile.json": {
+        "path": "velta/machine_profile.json.gz",
+        "bytes": 459,
+        "sha256": "7dbcdc3b1e264b3efe8f1ab628aac192a28efdf521ae6d81cb9fe6c92aa8092e",
+        "encoding": "gzip",
+        "decoded_sha256": "208a7ce8d573ff6c66e9b9a4c3fab02e3f6d7eaefac2b891915062322567a09c",
+        "decoded_bytes": 665
+      },
+      "model.glb": {
+        "path": "velta/model.glb.gz",
+        "bytes": 6426089,
+        "sha256": "42752cf8ea56964e0261377be7719d108a9e2c2bff6492d760733fc692cf444d",
+        "encoding": "gzip",
+        "decoded_sha256": "e6526d508158a474c76801be8ec25bebc6dd723fdff7cc980ca4940a6fad41d6",
+        "decoded_bytes": 12245672
+      }
+    },
+    "mesh": {
+      "rings": 4,
+      "remeshed": 2,
+      "missing": 0,
+      "degenerate": 163,
+      "sourceFaces": 15513,
+      "bodies": 166,
+      "boundaryFaces": 50
+    }
+  }
+}
