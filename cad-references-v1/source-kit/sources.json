@@ -1,0 +1,116 @@
+{
+  "tridex": {
+    "repository": "FrankenVoron/Tridex",
+    "commit": "e81abf1519dcd1ead141bc3ad16c281365a4d6df",
+    "cad": {
+      "url": "https://raw.githubusercontent.com/FrankenVoron/Tridex/e81abf1519dcd1ead141bc3ad16c281365a4d6df/CAD/Tridex_Assembly%20v13.zip?raw=1",
+      "path": "CAD/Tridex_Assembly v13.zip",
+      "sha256": "013c6595592fbf5e1978bc3b93653469ee1f7a19a07f03133a6775c79be22816",
+      "bytes": 36194956,
+      "gitblob": "5f55de7d4d72d4a82fe9ebc162b65bb108c8f3a7",
+      "names": [
+        "Tridex_Assembly v13.step"
+      ]
+    },
+    "license": {
+      "url": "https://raw.githubusercontent.com/FrankenVoron/Tridex/e81abf1519dcd1ead141bc3ad16c281365a4d6df/LICENSE?raw=1",
+      "path": "LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149,
+      "gitblob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+    },
+    "step": "Tridex_Assembly v13.step",
+    "size": 194954355,
+    "sha256": "2984b1baa602f89003d80a373ca5668a0321ed9351be00f062113a41fdfe30f7"
+  },
+  "legacy": {
+    "repository": "VoronDesign/Voron-Legacy",
+    "commit": "f89a32d7e21395170373096b9fd7d5918b2facdd",
+    "cad": {
+      "url": "https://raw.githubusercontent.com/VoronDesign/Voron-Legacy/f89a32d7e21395170373096b9fd7d5918b2facdd/CAD/VORON_Legacy_Assembly.step?raw=1",
+      "path": "CAD/VORON_Legacy_Assembly.step",
+      "sha256": "82eecfd29123ebad857255a6cb8c75d16306254f040d4896cea26f4c33243e1d",
+      "bytes": 68872454,
+      "gitblob": "d8d65a6aba6d37ecf4c3f7e68f5d74df0a6ee44d"
+    },
+    "license": {
+      "url": "https://raw.githubusercontent.com/VoronDesign/Voron-Legacy/f89a32d7e21395170373096b9fd7d5918b2facdd/LICENSE?raw=1",
+      "path": "LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149,
+      "gitblob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+    },
+    "step": "VORON_Legacy_Assembly.step",
+    "size": 68872454,
+    "sha256": "82eecfd29123ebad857255a6cb8c75d16306254f040d4896cea26f4c33243e1d"
+  },
+  "velta": {
+    "repository": "rogerlz/Doron-Velta",
+    "commit": "a82c296ccb510cbbfe7076c85b129f3d522aef9e",
+    "cad": {
+      "url": "https://raw.githubusercontent.com/rogerlz/Doron-Velta/a82c296ccb510cbbfe7076c85b129f3d522aef9e/CAD/Doron_Velta_R2%20v20.zip?raw=1",
+      "path": "CAD/Doron_Velta_R2 v20.zip",
+      "sha256": "65bd35a2d70344375e9cc6bd90b864b703550df52d9fa907c78c63ab0958ef84",
+      "bytes": 9947782,
+      "gitblob": "409aeed4e0c2dd3c8ae5c81cc99783150079d95c",
+      "names": [
+        "Doron_Velta_R2 v20.step"
+      ]
+    },
+    "license": {
+      "url": "https://raw.githubusercontent.com/rogerlz/Doron-Velta/a82c296ccb510cbbfe7076c85b129f3d522aef9e/LICENSE?raw=1",
+      "path": "LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149,
+      "gitblob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+    },
+    "step": "Doron_Velta_R2 v20.step",
+    "size": 47776207,
+    "sha256": "1edecdc7648ac03fd92ac417ebec64c85c8d906c0d07421c841a95d1420b57cc"
+  },
+  "salad180": {
+    "repository": "PrintersForAnts/Salad_Fork",
+    "commit": "194efb6e01a3322a893c5dad8d26a2e0d4a55a3d",
+    "cad": {
+      "url": "https://raw.githubusercontent.com/PrintersForAnts/Salad_Fork/194efb6e01a3322a893c5dad8d26a2e0d4a55a3d/CAD/180%20CAD.step?raw=1",
+      "path": "CAD/180 CAD.step",
+      "sha256": "e2cf020dc93973cdd9299994db08671421d3e8389d9472aaaf1c61e434cd3f90",
+      "bytes": 84561089,
+      "gitblob": "7c873552e74c28c7124f9d6d4ab005c59d7db1a4"
+    },
+    "license": {
+      "url": "https://raw.githubusercontent.com/PrintersForAnts/Salad_Fork/194efb6e01a3322a893c5dad8d26a2e0d4a55a3d/LICENSE?raw=1",
+      "path": "LICENSE",
+      "sha256": "605e9047a563c5c8396ffb18232aa4304ec56586aee537c45064c6fb425e44ad",
+      "bytes": 35129,
+      "gitblob": "e62ec04cdeece724caeeeeaeb6ae1f6af1bb6b9a"
+    },
+    "step": "180 CAD.step",
+    "size": 84561089,
+    "sha256": "e2cf020dc93973cdd9299994db08671421d3e8389d9472aaaf1c61e434cd3f90"
+  },
+  "tri120": {
+    "repository": "zruncho3d/tri-zero",
+    "commit": "16ffa62ee27fda8cd667a1c7c67d906c60a2dd72",
+    "cad": {
+      "url": "https://raw.githubusercontent.com/zruncho3d/tri-zero/16ffa62ee27fda8cd667a1c7c67d906c60a2dd72/CAD/Tri-Zero-Alpha6-2022-10-30.step.zip?raw=1",
+      "path": "CAD/Tri-Zero-Alpha6-2022-10-30.step.zip",
+      "sha256": "3d6ee40934adb1dcbaf9d4ad1dd51f5414cad8da966a66f412d0a6256252d99d",
+      "bytes": 23048096,
+      "gitblob": "1ad40902b0a6c240e9e78b995f6452b53a9d70de",
+      "names": [
+        "Tri-Zero-Alpha6-2022-10-30.step"
+      ]
+    },
+    "license": {
+      "url": "https://raw.githubusercontent.com/zruncho3d/tri-zero/16ffa62ee27fda8cd667a1c7c67d906c60a2dd72/LICENSE?raw=1",
+      "path": "LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149,
+      "gitblob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+    },
+    "step": "Tri-Zero-Alpha6-2022-10-30.step",
+    "size": 137683119,
+    "sha256": "bf499a03432c5b8d52015c9b6d12dd1e34406b39a0bc57a767d1a1226d2b0e07"
+  }
+}

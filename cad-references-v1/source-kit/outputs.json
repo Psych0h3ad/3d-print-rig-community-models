@@ -1,0 +1,157 @@
+{
+  "tridex": {
+    "flat_glb_sha256": "3e4d7553c79315de379f996e4fd9c958bad7d7c425403ae9a395fdcb5d4b014b",
+    "files": {
+      "assembly_manifest.json": {
+        "bytes": 808358,
+        "sha256": "e705f5d86c699d8694ce8fe6eacf43c74afa70139386cb58a24b3a56d0aee90e"
+      },
+      "machine_profile.json": {
+        "bytes": 659,
+        "sha256": "0762b07f8890d8b85d24bd29436499c41b9b60fdb14a83c2e6d454ec8be75f5f"
+      },
+      "model.glb": {
+        "bytes": 63043680,
+        "sha256": "87eb4f8076632f6906a28c0ff95480f1b4b71602392b32fe03a136f0b2fe1178"
+      }
+    },
+    "gzip": {
+      "model.glb.gz": {
+        "bytes": 30922895,
+        "sha256": "ffcf392a9f610b490a3c77306a42db1727f036286cbd19ed9dc2ac6c0a76130c"
+      },
+      "machine_profile.json.gz": {
+        "bytes": 457,
+        "sha256": "afff79f89b1020bc8ec094961808331b0f4df3ce848dfcb8eabf7388c318cfb9"
+      },
+      "assembly_manifest.json.gz": {
+        "bytes": 128872,
+        "sha256": "1a89c3d3dec0b8e44b84e25078241ead1972618ce2c9394f9ea4632de7684ea0"
+      }
+    }
+  },
+  "legacy": {
+    "flat_glb_sha256": "4de003b6e74965a6c74aa63b0d46def639e3c16bf120661e82fdff49a97e01f6",
+    "files": {
+      "assembly_manifest.json": {
+        "bytes": 413191,
+        "sha256": "aada355fe5381ec796dd9b3b0e07e7321750c83699f1d87c8dc0ccca8c8cf20b"
+      },
+      "machine_profile.json": {
+        "bytes": 665,
+        "sha256": "d0a37737813c7563e5f6d4255ee8e74bdb28e315b9977a75953ae91739a86abf"
+      },
+      "model.glb": {
+        "bytes": 22467548,
+        "sha256": "2e46ad32dcfb13b7ec05be4b8e042597671fb6e9751380c4c22b94f2efc00e00"
+      }
+    },
+    "gzip": {
+      "model.glb.gz": {
+        "bytes": 11286503,
+        "sha256": "ab7b04c580f14339fbb6695e33ebdefe45d80cb61e7d98850c4c78499d1acb99"
+      },
+      "machine_profile.json.gz": {
+        "bytes": 413,
+        "sha256": "942d08f642710d76945afe98eb36d0cce33fbf17cc6c3e6cdf833a54f5ca6041"
+      },
+      "assembly_manifest.json.gz": {
+        "bytes": 57574,
+        "sha256": "1c2c382aed6000da9ad5cd59f22f66632967813bf3d10eba0a9967dba82ddb37"
+      }
+    }
+  },
+  "velta": {
+    "flat_glb_sha256": "5fdca8ab083094d9354d3b2737fbd0f1bd18ed003d5fd6552e08337c10f97632",
+    "files": {
+      "assembly_manifest.json": {
+        "bytes": 210037,
+        "sha256": "7b78ca5ed0dc788e73449fe3429992752d9829f5ea5fff442f711d60d61edfbb"
+      },
+      "machine_profile.json": {
+        "bytes": 665,
+        "sha256": "208a7ce8d573ff6c66e9b9a4c3fab02e3f6d7eaefac2b891915062322567a09c"
+      },
+      "model.glb": {
+        "bytes": 12245672,
+        "sha256": "e6526d508158a474c76801be8ec25bebc6dd723fdff7cc980ca4940a6fad41d6"
+      }
+    },
+    "gzip": {
+      "model.glb.gz": {
+        "bytes": 6426089,
+        "sha256": "42752cf8ea56964e0261377be7719d108a9e2c2bff6492d760733fc692cf444d"
+      },
+      "machine_profile.json.gz": {
+        "bytes": 459,
+        "sha256": "7dbcdc3b1e264b3efe8f1ab628aac192a28efdf521ae6d81cb9fe6c92aa8092e"
+      },
+      "assembly_manifest.json.gz": {
+        "bytes": 36220,
+        "sha256": "93cc43308cdd9ad0a43fd2bdbd8b8cb97e3e4027a635fcf326a58d4d52edac78"
+      }
+    }
+  },
+  "salad180": {
+    "flat_glb_sha256": "3cf303faff88ee69f3fcfdfa373175e4588434b858efd22bc1a1bbdec08581fa",
+    "files": {
+      "assembly_manifest.json": {
+        "bytes": 593213,
+        "sha256": "ad61fae7ea64441802295f67f840bdb69c5a5ab3bac0412db91a0404452a19d4"
+      },
+      "machine_profile.json": {
+        "bytes": 666,
+        "sha256": "7b1408e9fbd651629b9bc41ad572a6833e76d2b6084087c6a15dbf8b3caad44c"
+      },
+      "model.glb": {
+        "bytes": 24299044,
+        "sha256": "2d879df139ec097a52960ccc12131f5f92321dd52318ef4090c420793c071e7a"
+      }
+    },
+    "gzip": {
+      "assembly_manifest.json.gz": {
+        "bytes": 81964,
+        "sha256": "0ac124260420e0a5013040c971bca22bd5f0a36aea6638f3eb9ca82fbe01a4c3"
+      },
+      "machine_profile.json.gz": {
+        "bytes": 421,
+        "sha256": "0804dc2c5b33fd2ea110c144a08acf50539312375218ab3c757f1f569f6a1d3b"
+      },
+      "model.glb.gz": {
+        "bytes": 9744431,
+        "sha256": "61a9721433c3911a0bd0038a18c914141b2ba6c73ba72251c019de5556141ada"
+      }
+    }
+  },
+  "tri120": {
+    "flat_glb_sha256": "1de36ac59251ae211ef134a7ccdf9d6901272e0b94d590cc9bf4018d4fc6f7d5",
+    "files": {
+      "assembly_manifest.json": {
+        "bytes": 839172,
+        "sha256": "f9349e430ea11522a302ee370ad5b0ad59f8be9f14f38eb140486886d81834fd"
+      },
+      "machine_profile.json": {
+        "bytes": 676,
+        "sha256": "91db10b0381378555b980bde9f3ac0d5bd55da0b8fc6835eee82a98f9ef7328e"
+      },
+      "model.glb": {
+        "bytes": 28065688,
+        "sha256": "23489cfce10479173718c7bd6d494688d392e8644fc7039ddcbd610ab4db61ef"
+      }
+    },
+    "gzip": {
+      "assembly_manifest.json.gz": {
+        "bytes": 75577,
+        "sha256": "9d4e38517b50450b47d891d096e052b233cbef8ee51ee3f5eb8db3ac170253fb"
+      },
+      "machine_profile.json.gz": {
+        "bytes": 465,
+        "sha256": "8cbafeca88010f53abcc02ead82a544624319f1fcef525d5c1b914e821c5b016"
+      },
+      "model.glb.gz": {
+        "bytes": 9946813,
+        "sha256": "a4c7f6a56837460670f2abf84f49e08931bb953eaf0e781d191fe180c85d9bb0"
+      }
+    }
+  }
+}
